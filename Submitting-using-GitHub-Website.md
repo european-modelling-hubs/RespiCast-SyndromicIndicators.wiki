@@ -1,6 +1,6 @@
 New forecast data has to be submitted using pull requests from a forked version of this repository. This will trigger all the validation checks to ensure a successful acquisition of the forecasts.
 
-1. *Only for the first submission.* Go to the repository [`flu-forecast-hub`](https://github.com/european-modelling-hubs/flu-forecast-hub) on GitHub and click on `Fork` button to create your personal copy of the repository
+1. *Only for the first submission.* Go to the repository [`syndromicDiseasesForecastHub`](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub) on GitHub and click on `Fork` button to create your personal copy of the repository
 
 2. Sync your repository clicking the `Sync fork` button (in the root page of the repository). 
 

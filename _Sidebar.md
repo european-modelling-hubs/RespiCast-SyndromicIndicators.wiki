@@ -15,4 +15,4 @@
 * Submitting
   * [Submitting using GitHub Website](Submitting-using-GitHub-Website)
   * [Submitting using GitHub Command Line](Submitting-using-GitHub-Command-Line)
-* [Frequently Asked Questions](https://github.com/european-modelling-hubs/flu-forecast-hub/wiki/Frequently-Asked-Questions)
+* [Frequently Asked Questions](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/wiki/Frequently-Asked-Questions)

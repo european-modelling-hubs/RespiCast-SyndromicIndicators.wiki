@@ -1,21 +1,21 @@
 ## Scope
 1. **What countries are included as targets of forecasts?**
 
-Individuals worldwide are welcome to submit forecasts for any EU/EEA country. A list of EU/EEA countries with related two-letter country abbreviations (ISO2 codes) is provided [here](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/locations_iso2_codes.csv). 
+Individuals worldwide are welcome to submit forecasts for any EU/EEA country. A list of EU/EEA countries with related two-letter country abbreviations (ISO2 codes) is provided [here](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/blob/main/supporting-files/locations_iso2_codes.csv). 
 
 
 ## Data
 1. **Is historical data available for the disease indicators, and where can it be found?**
 
-Historical data regarding forecasting targets can be found in the [target-data](https://github.com/european-modelling-hubs/flu-forecast-hub/tree/main/target-data) folder of this repository.
+Historical data regarding forecasting targets can be found in the [target-data](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/tree/main/target-data) folder of this repository.
 
 2. **What other data is available and where can it be found?**
 
-Any other data source you may have access to, including alternative surveillance data, weather/climate information, or contact data, can be used to enhance the accuracy of your forecasts. ECDC provides supplementary data on positivity rates, age-disaggregated incidences, and other relevant indicators at the following [GitHub repository](https://github.com/EU-ECDC/Respiratory_viruses_weekly_data). Nonetheless, it is important to emphasise that forecasts will be evaluated against data contained in [target-data](https://github.com/european-modelling-hubs/flu-forecast-hub/tree/main/target-data) folder within this repository.
+Any other data source you may have access to, including alternative surveillance data, weather/climate information, or contact data, can be used to enhance the accuracy of your forecasts. ECDC provides supplementary data on positivity rates, age-disaggregated incidences, and other relevant indicators at the following [GitHub repository](https://github.com/EU-ECDC/Respiratory_viruses_weekly_data). Nonetheless, it is important to emphasise that forecasts will be evaluated against data contained in [target-data](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/tree/main/target-data) folder within this repository.
 
 3. **What is considered the ground truth data, especially given that indicator data may be corrected retrospectively?**
 
-We consider ground truth the data contained in the [target-data](https://github.com/european-modelling-hubs/flu-forecast-hub/tree/main/target-data) folder within this repository. Consequently, forecasts will be evaluated against this data. Decisions on how to account for retrospective data corrections will be made as more and more data snapshots become available. 
+We consider ground truth the data contained in the [target-data](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/tree/main/target-data) folder within this repository. Consequently, forecasts will be evaluated against this data. Decisions on how to account for retrospective data corrections will be made as more and more data snapshots become available. 
 
 ## Submissions
 1. **What is the closing day for the weekly submission?**
