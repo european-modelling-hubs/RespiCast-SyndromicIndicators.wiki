@@ -4,7 +4,7 @@
 
 </div>
 
-* [How to Join the EU Flu Forecasting Hub](How-to-join)
+* [How to Join the EU Syndromic Disease Forecasting Hub](How-to-join)
 * [Preparing to Submit](Preparing-to-submit)
   * [Metadata](Metadata)
 * Forecasting
