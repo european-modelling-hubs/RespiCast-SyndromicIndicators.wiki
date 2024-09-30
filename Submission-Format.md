@@ -27,7 +27,7 @@ The CSV file must be contain only the following columns (in any order). No addit
 ### Notes on each variable
 #### origin_date
 This should correspond with the date in the filename: see [above](#File-name). The date must use the format `YYYY-MM-DD` and represents the origin date of the forecast (i.e., last day of submission window). 
-**Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/blob/main/supporting-files/forecasting_weeks.csv)
+**Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/syndromicIndicatorsForecastHub/blob/main/supporting-files/forecasting_weeks.csv)
 
 #### target
 Values in the `target` column must be character (string) and must be equal to **"ILI incidence"** or **"ARI incidence"**
@@ -35,17 +35,17 @@ Values in the `target` column must be character (string) and must be equal to **
 #### target\_end\_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
 
-This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template CSV](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/blob/main/supporting-files/isoweeks_2023-2024.csv) to convert between an ISO week and its end date.
+This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template CSV](https://github.com/european-modelling-hubs/syndromicIndicatorsForecastHub/blob/main/supporting-files/isoweeks_2023-2024.csv) to convert between an ISO week and its end date.
 
-**Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/blob/main/supporting-files/forecasting_weeks.csv)
+**Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/syndromicIndicatorsForecastHub/blob/main/supporting-files/forecasting_weeks.csv)
 
 #### horizon
 Values in the `horizon` column must be an integer indicating the week ahead to which the forecast is referred. The horizon is computed with respect to the week of the last data update. Consult the `forecasting_weeks` file for a correlation between the origin_date and the dates to which the horizons are related. Beginning from forecasting round 11 of the 2023-2024 season, we've introduced the inclusion of horizons 0 and -1. These horizons are also calculated in relation to the week of the last available ground truth target data point. 
 
-We use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/blob/main/supporting-files/isoweeks_2023-2024.csv) for CSV files converting between dates and ISO weeks.
+We use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/syndromicIndicatorsForecastHub/blob/main/supporting-files/isoweeks_2023-2024.csv) for CSV files converting between dates and ISO weeks.
 
 #### location
-Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes for EU countries or an [ISO 3166-2:GB](https://en.wikipedia.org/wiki/ISO_3166-2:GB) extended geocode for UK countries. We provide a [geocode file](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/blob/main/supporting-files/locations_iso2_codes.csv) to convert between country names and ISO-2 codes or, if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
+Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes for EU countries or an [ISO 3166-2:GB](https://en.wikipedia.org/wiki/ISO_3166-2:GB) extended geocode for UK countries. We provide a [geocode file](https://github.com/european-modelling-hubs/syndromicIndicatorsForecastHub/blob/main/supporting-files/locations_iso2_codes.csv) to convert between country names and ISO-2 codes or, if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
 
 #### output_type
 Values in the `output_type` column are one of

@@ -4,7 +4,7 @@
 
 </div>
 
-* [How to Join the EU Syndromic Disease Forecasting Hub](How-to-join)
+* [How to Join the EU Syndromic Indicators Forecasting Hub](How-to-join)
 * [Preparing to Submit](Preparing-to-submit)
   * [Metadata](Metadata)
 * Forecasting
@@ -15,4 +15,4 @@
 * Submitting
   * [Submitting using GitHub Website](Submitting-using-GitHub-Website)
   * [Submitting using GitHub Command Line](Submitting-using-GitHub-Command-Line)
-* [Frequently Asked Questions](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/wiki/Frequently-Asked-Questions)
+* [Frequently Asked Questions](https://github.com/european-modelling-hubs/syndromicIndicatorsForecastHub/wiki/Frequently-Asked-Questions)

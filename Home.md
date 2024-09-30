@@ -1,8 +1,8 @@
-Welcome to the European Syndromic Disease Forecasting Hub wiki!
+Welcome to the European Syndromic Indicators Forecasting Hub wiki!
 
 For forecast visualisations and reports, go to the [Hub Website](https://respicast.ecdc.europa.eu/).
 
-This Wiki contains technical details required for submitting forecasts to the European Syndromic Disease Forecasting Hub.
+This Wiki contains technical details required for submitting forecasts to the European Syndromic Indicators Forecasting Hub.
 
 In this Wiki, you will find guidance on how to [prepare for the first submission](Preparing-to-submit), what [forecasts](Targets-and-horizons) we are collating, how to structure your forecasts in the right [format](Submission-format), and how to submit via the GitHub [website](Submitting-using-GitHub-Website) or [command line](Submitting-using-GitHub-Command-Line).
 
@@ -11,7 +11,7 @@ This is an adapted version of materials provided by the [US COVID-19 Forecast Hu
 
 ### Wiki Contents
 
-* [How to Join the EU Syndromic Disease Forecasting Hub](How-to-join)
+* [How to Join the EU Syndromic Indicators Forecasting Hub](How-to-join)
 * [Preparing to Submit](Preparing-to-submit)
   * [Metadata](Metadata)
 * Forecasting
@@ -22,4 +22,4 @@ This is an adapted version of materials provided by the [US COVID-19 Forecast Hu
 * Submitting
   * [Submitting using GitHub Website](Submitting-using-GitHub-Website)
   * [Submitting using GitHub Command Line](Submitting-using-GitHub-Command-Line)
-* [Frequently Asked Questions](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/wiki/Frequently-Asked-Questions)
+* [Frequently Asked Questions](https://github.com/european-modelling-hubs/syndromicIndicatorsForecastHub/wiki/Frequently-Asked-Questions)
