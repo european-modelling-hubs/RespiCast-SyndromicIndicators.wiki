@@ -16,13 +16,13 @@ The CSV file must be contain only the following columns (in any order). No addit
 | column | column type | description |
 | -------- | -------- | ------- |
 | [`origin_date`](#origin_date) | date | Date as **YYYY-MM-DD**, last day of submission window (Wednesday)|
-| [`target`](#target) | string | Fixed value: **"ILI incidence"**|
+| [`target`](#target) | string | Value must be one of: **"ILI incidence"**, **"ARI incidence"**|
 | [`target_end_date`](#target_date) | date | Date in format **YYYY-MM-DD**: the last day of the target week (Sunday)|
 | [`horizon`](#target_horizon) | integer | Week ahead from -1 to 4, i.e. target week of the forecast, starting from the week corresponding to the last ERVISS data update|
 | [`location`](#location) | string | An **ISO-2** or **ISO 3166-2:GB** country code |
 | [`output_type`](#output_type) | string | One of **"quantile"** or **"median"** |
 | [`output_type_id`](#output_type_id) | string | When `output_type = "quantile"`, one of the 23 accepted quantiles. When `output_type = "median"` shall be an empty string|
-| [`value`](#value) | decimal | The **forecasted incidence**, a non-negative number of new ILI cases per $100,000$ in the target week and output type specified|
+| [`value`](#value) | decimal | The **forecasted incidence**, a non-negative number of new ILI/ARI cases per $100,000$ in the target week and output type specified|
 
 ### Notes on each variable
 #### origin_date
@@ -30,7 +30,7 @@ This should correspond with the date in the filename: see [above](#File-name). T
 **Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/syndromicDiseasesForecastHub/blob/main/supporting-files/forecasting_weeks.csv)
 
 #### target
-Values in the `target` column must be a character (string) equal to **"ILI incidence"**
+Values in the `target` column must be character (string) and must be equal to **"ILI incidence"** or **"ARI incidence"**
 
 #### target\_end\_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
@@ -53,7 +53,7 @@ Values in the `output_type` column are one of
 -  **“median”**
 -  **“quantile”**
 
-This value indicates whether that row corresponds to a median forecast or a quantile forecast. Median forecasts are used in visualization as point values, while quantile forecasts are used in visualisation and in ensemble construction, as long as all the quantiles given below are present. 
+This value indicates whether that row corresponds to a median forecast or a quantile forecast. Median forecasts are used in visualisation as point values, while quantile forecasts are used in visualisation and in ensemble construction, as long as all the quantiles given below are present. 
 
 Forecasts must include exactly 1 “median” forecast for each unique combination of `location`, `target`, `horizon`.
 
