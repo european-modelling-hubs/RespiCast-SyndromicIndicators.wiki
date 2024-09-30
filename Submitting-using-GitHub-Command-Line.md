@@ -32,9 +32,9 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 7. Navigate to the `model-output` folder (where all the forecasts are stored).
 
-	**ONLY BEFORE THE FIRST SUBMISSION**: Create and name your own forecasts folder in the format `team-model` (where team and model correspond to the `team_abbr` and `model_abbr` fields of the metadata file). 
+	**ONLY BEFORE THE FIRST SUBMISSION**: Create and name your own forecasts folder in the format `<team>-<model>` (where <team> and <model> correspond to the `team_abbr` and `model_abbr` fields of the metadata file). 
 
-8. Copy your forecasts/changes file to your forecasts folder (the `team-model` folder above). 
+8. Copy your forecasts/changes file to your forecasts folder (the `<team>-<model>` folder above). 
 
 9. Commit your changes via the standard git commands:
 	
