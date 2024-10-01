@@ -7,7 +7,7 @@ We rely on GitHub to store and interact with forecasts. To submit a forecast, yo
 
 Broadly, the steps to submit are:
 
-1. [Fork](https://guides.github.com/activities/forking/) this repository (called `syndromicIndicatorsForecastHub`)
+1. [Fork](https://guides.github.com/activities/forking/) this repository (called `RespiCast-SyndromicIndicators`)
     - Use the `Fork` button at the top right of the main page of the repository
     - (optional) In case you want to use the CLI and keep your fork synchronized with the main repository, [configure a remote](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork) and [sync](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) your fork
 
