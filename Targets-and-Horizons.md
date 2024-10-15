@@ -26,7 +26,7 @@ For ILI/ARI incidence forecasts, we focus on horizons between 1 and 4 weeks ahea
 All dates used in the forecast submission should use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday.
 
 Date conversion helpers include:
-* We provide a [csv template](https://github.com/european-modelling-hubs/RespiCast-SyndromicIndicators/blob/main/supporting-files/isoweeks_2023-2024.csv) with the start and end dates for different weeks.
+* We provide a [csv template](https://github.com/european-modelling-hubs/RespiCast-SyndromicIndicators/blob/main/supporting-files/isoweeks_2024-2025.csv) with the start and end dates for different weeks.
 
 ## Frequency
 Forecasts should be submitted once per week at any time after new data has been uploaded (between Friday and Monday) and next Wednesday at 23:59 CET.
