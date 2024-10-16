@@ -4,6 +4,7 @@ Each ground truth CSV file contains the following columns:
 
 | column | column type | description |
 | -------- | -------- | ------- |
+| `target` | string | The forecast target; one of: "ILI incidence", "ARI incidence" |
 | `location` | string | **ISO-2** code identifying the country |
 | `truth_date` | date | Date in format **YYYY-MM-DD**: the last day of the truth week (Sunday)|
 | `year_week` | string | A string denoting the year and week to which the truth data corresponds |
@@ -11,10 +12,11 @@ Each ground truth CSV file contains the following columns:
 
 Below are illustrative rows as examples:
 
-    location,truth_date,year_week,value
-    AT,2023-11-26,2023-W47,2778.61155182025
-    AT,2023-11-19,2023-W46,2184.92925304376
-    AT,2023-11-12,2023-W45,2248.43487555352
+    target,location,truth_date,year_week,value
+    ILI incidence,AT,2024-04-07,2024-W14,1512.6
+    ILI incidence,AT,2024-03-31,2024-W13,1629.1
+    ILI incidence,AT,2024-03-24,2024-W12,2179.8
+    ILI incidence,AT,2024-03-17,2024-W11,1798.0
 
 From the first row, for instance, we can read that in Austria (AT), during week $47$ of the year $2023$, ending on Sunday, November 26, 2023, the reported ILI/ARI incidence per $100,000$ was approximately $2778.61$.
 
